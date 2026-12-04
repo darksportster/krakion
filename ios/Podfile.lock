@@ -1,0 +1,646 @@
+PODS:
+  - Ads-CN/BUAdSDK_Compatible (4.9.0.7):
+    - Ads-CN/Dep_Compatible
+  - Ads-CN/Dep_Compatible (4.9.0.7):
+    - BUAdSDK (~> 0.1.0.24)
+    - BURelyFoundation/CSJ (~> 0.0.3.19)
+  - Ads-Global/BUAdSDK_Compatible (5.3.1.1):
+    - Ads-Global/BURelyAdSDK
+    - Ads-Global/Dep_Compatible
+  - Ads-Global/BURelyAdSDK (5.3.1.1)
+  - Ads-Global/Dep_Compatible (5.3.1.1):
+    - BURelyFoundation_Global/Pangle (~> 0.1.1.0)
+  - AFNetworking (4.0.1):
+    - AFNetworking/NSURLSession (= 4.0.1)
+    - AFNetworking/Reachability (= 4.0.1)
+    - AFNetworking/Security (= 4.0.1)
+    - AFNetworking/Serialization (= 4.0.1)
+    - AFNetworking/UIKit (= 4.0.1)
+  - AFNetworking/NSURLSession (4.0.1):
+    - AFNetworking/Reachability
+    - AFNetworking/Security
+    - AFNetworking/Serialization
+  - AFNetworking/Reachability (4.0.1)
+  - AFNetworking/Security (4.0.1)
+  - AFNetworking/Serialization (4.0.1)
+  - AFNetworking/UIKit (4.0.1):
+    - AFNetworking/NSURLSession
+  - AppLovinSDK (11.10.1)
+  - audioplayers_darwin (0.0.1):
+    - Flutter
+    - FlutterMacOS
+  - BidMachine (2.3.0.2):
+    - BidMachine/Core (= 2.3.0.2)
+  - BidMachine/ApiCore (2.3.0.2)
+  - BidMachine/BiddingCore (2.3.0.2):
+    - BidMachine/ApiCore
+    - StackIAB (~> 2.2.1)
+    - StackModules (~> 1.5.1)
+  - BidMachine/Core (2.3.0.2):
+    - BidMachine/ApiCore
+    - BidMachine/BiddingCore
+    - BidMachine/ModulesCore
+  - BidMachine/ModulesCore (2.3.0.2):
+    - BidMachine/ApiCore
+  - BUAdSDK (0.1.0.26):
+    - BUAdSDK/BUAdSDK (= 0.1.0.26)
+  - BUAdSDK/BUAdSDK (0.1.0.26)
+  - BURelyFoundation/AFNetworking (0.0.3.24)
+  - BURelyFoundation/BURelyFoundation (0.0.3.24)
+  - BURelyFoundation/CSJ (0.0.3.24):
+    - BURelyFoundation/AFNetworking
+    - BURelyFoundation/BURelyFoundation
+    - BURelyFoundation/Foundation
+    - BURelyFoundation/Gecko
+    - BURelyFoundation/HM
+    - BURelyFoundation/NETWork
+    - BURelyFoundation/SDWebImage
+    - BURelyFoundation/YYModel
+    - BURelyFoundation/ZFPlayer
+    - BURelyFoundation/Zip
+  - BURelyFoundation/Foundation (0.0.3.24):
+    - BURelyFoundation/NETWork
+  - BURelyFoundation/Gecko (0.0.3.24):
+    - BURelyFoundation/Foundation
+  - BURelyFoundation/HM (0.0.3.24)
+  - BURelyFoundation/NETWork (0.0.3.24):
+    - BURelyFoundation/AFNetworking
+  - BURelyFoundation/SDWebImage (0.0.3.24):
+    - BURelyFoundation/Foundation
+  - BURelyFoundation/YYModel (0.0.3.24)
+  - BURelyFoundation/ZFPlayer (0.0.3.24):
+    - BURelyFoundation/Foundation
+    - BURelyFoundation/Zip
+  - BURelyFoundation/Zip (0.0.3.24):
+    - BURelyFoundation/Foundation
+  - BURelyFoundation_Global/AFNetworking (0.1.1.3)
+  - BURelyFoundation_Global/Foundation (0.1.1.3):
+    - BURelyFoundation_Global/NETWork
+  - BURelyFoundation_Global/Gecko (0.1.1.3):
+    - BURelyFoundation_Global/Foundation
+  - BURelyFoundation_Global/Header (0.1.1.3)
+  - BURelyFoundation_Global/NETWork (0.1.1.3):
+    - BURelyFoundation_Global/AFNetworking
+  - BURelyFoundation_Global/Pangle (0.1.1.3):
+    - BURelyFoundation_Global/AFNetworking
+    - BURelyFoundation_Global/Foundation
+    - BURelyFoundation_Global/Gecko
+    - BURelyFoundation_Global/Header
+    - BURelyFoundation_Global/NETWork
+    - BURelyFoundation_Global/SDWebImage
+    - BURelyFoundation_Global/YYModel
+    - BURelyFoundation_Global/ZFPlayer
+    - BURelyFoundation_Global/Zip
+  - BURelyFoundation_Global/SDWebImage (0.1.1.3):
+    - BURelyFoundation_Global/Foundation
+  - BURelyFoundation_Global/YYModel (0.1.1.3)
+  - BURelyFoundation_Global/ZFPlayer (0.1.1.3):
+    - BURelyFoundation_Global/Foundation
+    - BURelyFoundation_Global/Zip
+  - BURelyFoundation_Global/Zip (0.1.1.3):
+    - BURelyFoundation_Global/Foundation
+  - DivKit (24.2.0):
+    - DivKit_Base (= 24.2.0)
+    - DivKit_BaseTiny (= 24.2.0)
+    - DivKit_BaseUI (= 24.2.0)
+    - DivKit_CommonCore (= 24.2.0)
+    - DivKit_LayoutKit (= 24.2.0)
+    - DivKit_LayoutKitInterface (= 24.2.0)
+    - DivKit_Networking (= 24.2.0)
+    - DivKit_Serialization (= 24.2.0)
+  - DivKit_Base (24.2.0):
+    - DivKit_BaseTiny (= 24.2.0)
+    - DivKit_BaseUI (= 24.2.0)
+  - DivKit_BaseTiny (24.2.0)
+  - DivKit_BaseUI (24.2.0):
+    - DivKit_BaseTiny (= 24.2.0)
+  - DivKit_CommonCore (24.2.0):
+    - DivKit_Base (= 24.2.0)
+    - DivKit_BaseTiny (= 24.2.0)
+  - DivKit_LayoutKit (24.2.0):
+    - DivKit_BaseTiny (= 24.2.0)
+    - DivKit_BaseUI (= 24.2.0)
+    - DivKit_CommonCore (= 24.2.0)
+    - DivKit_LayoutKitInterface (= 24.2.0)
+  - DivKit_LayoutKitInterface (24.2.0):
+    - DivKit_Base (= 24.2.0)
+    - DivKit_BaseTiny (= 24.2.0)
+    - DivKit_BaseUI (= 24.2.0)
+  - DivKit_Networking (24.2.0):
+    - DivKit_Base (= 24.2.0)
+  - DivKit_Serialization (24.2.0):
+    - DivKit_CommonCore (= 24.2.0)
+  - FBAudienceNetwork (6.12.0)
+  - Flutter (1.0.0)
+  - Fyber_Marketplace_SDK (8.1.9):
+    - Fyber_Marketplace_SDK/IASDKCore (= 8.1.9)
+  - Fyber_Marketplace_SDK/IASDKCore (8.1.9)
+  - GDTMobSDK (4.14.45):
+    - GDTMobSDK/GDTMobSDK (= 4.14.45)
+  - GDTMobSDK/GDTMobSDK (4.14.45)
+  - Google-Mobile-Ads-SDK (10.8.0):
+    - GoogleAppMeasurement (< 11.0, >= 7.0)
+    - GoogleUserMessagingPlatform (>= 1.1)
+  - GoogleAppMeasurement (10.29.0):
+    - GoogleAppMeasurement/AdIdSupport (= 10.29.0)
+    - GoogleUtilities/AppDelegateSwizzler (~> 7.11)
+    - GoogleUtilities/MethodSwizzler (~> 7.11)
+    - GoogleUtilities/Network (~> 7.11)
+    - "GoogleUtilities/NSData+zlib (~> 7.11)"
+    - nanopb (< 2.30911.0, >= 2.30908.0)
+  - GoogleAppMeasurement/AdIdSupport (10.29.0):
+    - GoogleAppMeasurement/WithoutAdIdSupport (= 10.29.0)
+    - GoogleUtilities/AppDelegateSwizzler (~> 7.11)
+    - GoogleUtilities/MethodSwizzler (~> 7.11)
+    - GoogleUtilities/Network (~> 7.11)
+    - "GoogleUtilities/NSData+zlib (~> 7.11)"
+    - nanopb (< 2.30911.0, >= 2.30908.0)
+  - GoogleAppMeasurement/WithoutAdIdSupport (10.29.0):
+    - GoogleUtilities/AppDelegateSwizzler (~> 7.11)
+    - GoogleUtilities/MethodSwizzler (~> 7.11)
+    - GoogleUtilities/Network (~> 7.11)
+    - "GoogleUtilities/NSData+zlib (~> 7.11)"
+    - nanopb (< 2.30911.0, >= 2.30908.0)
+  - GoogleUserMessagingPlatform (3.1.0)
+  - GoogleUtilities/AppDelegateSwizzler (7.13.3):
+    - GoogleUtilities/Environment
+    - GoogleUtilities/Logger
+    - GoogleUtilities/Network
+    - GoogleUtilities/Privacy
+  - GoogleUtilities/Environment (7.13.3):
+    - GoogleUtilities/Privacy
+    - PromisesObjC (< 3.0, >= 1.2)
+  - GoogleUtilities/Logger (7.13.3):
+    - GoogleUtilities/Environment
+    - GoogleUtilities/Privacy
+  - GoogleUtilities/MethodSwizzler (7.13.3):
+    - GoogleUtilities/Logger
+    - GoogleUtilities/Privacy
+  - GoogleUtilities/Network (7.13.3):
+    - GoogleUtilities/Logger
+    - "GoogleUtilities/NSData+zlib"
+    - GoogleUtilities/Privacy
+    - GoogleUtilities/Reachability
+  - "GoogleUtilities/NSData+zlib (7.13.3)":
+    - GoogleUtilities/Privacy
+  - GoogleUtilities/Privacy (7.13.3)
+  - GoogleUtilities/Reachability (7.13.3):
+    - GoogleUtilities/Logger
+    - GoogleUtilities/Privacy
+  - in_app_purchase_storekit (0.0.1):
+    - Flutter
+    - FlutterMacOS
+  - in_app_review (2.0.0):
+    - Flutter
+  - InMobiSDK/Core (10.1.4)
+  - IronSourceSDK (7.3.1.0)
+  - MintegralAdSDK (7.4.1):
+    - MintegralAdSDK/BannerAd (= 7.4.1)
+    - MintegralAdSDK/BidBannerAd (= 7.4.1)
+    - MintegralAdSDK/BidInterstitialVideoAd (= 7.4.1)
+    - MintegralAdSDK/BidNativeAd (= 7.4.1)
+    - MintegralAdSDK/BidNewInterstitialAd (= 7.4.1)
+    - MintegralAdSDK/BidRewardVideoAd (= 7.4.1)
+    - MintegralAdSDK/InterstitialVideoAd (= 7.4.1)
+    - MintegralAdSDK/NativeAd (= 7.4.1)
+    - MintegralAdSDK/NewInterstitialAd (= 7.4.1)
+    - MintegralAdSDK/RewardVideoAd (= 7.4.1)
+  - MintegralAdSDK/BannerAd (7.4.1):
+    - MintegralAdSDK/NativeAd
+  - MintegralAdSDK/BidBannerAd (7.4.1):
+    - MintegralAdSDK/BannerAd
+    - MintegralAdSDK/BidNativeAd
+  - MintegralAdSDK/BidInterstitialVideoAd (7.4.1):
+    - MintegralAdSDK/BidNativeAd
+    - MintegralAdSDK/InterstitialVideoAd
+  - MintegralAdSDK/BidNativeAd (7.4.1):
+    - MintegralAdSDK/NativeAd
+  - MintegralAdSDK/BidNewInterstitialAd (7.4.1):
+    - MintegralAdSDK/BidNativeAd
+    - MintegralAdSDK/NewInterstitialAd
+  - MintegralAdSDK/BidRewardVideoAd (7.4.1):
+    - MintegralAdSDK/BidNativeAd
+    - MintegralAdSDK/RewardVideoAd
+  - MintegralAdSDK/BidSplashAd (7.4.1):
+    - MintegralAdSDK/BidNativeAd
+    - MintegralAdSDK/SplashAd
+  - MintegralAdSDK/InterstitialVideoAd (7.4.1):
+    - MintegralAdSDK/NativeAd
+  - MintegralAdSDK/NativeAd (7.4.1)
+  - MintegralAdSDK/NewInterstitialAd (7.4.1):
+    - MintegralAdSDK/InterstitialVideoAd
+    - MintegralAdSDK/NativeAd
+  - MintegralAdSDK/RewardVideoAd (7.4.1):
+    - MintegralAdSDK/NativeAd
+  - MintegralAdSDK/SplashAd (7.4.1):
+    - MintegralAdSDK/NativeAd
+  - myTargetSDK (5.18.0):
+    - myTrackerSDK (~> 3.0.3)
+  - myTrackerSDK (3.0.8)
+  - nanopb (2.30910.0):
+    - nanopb/decode (= 2.30910.0)
+    - nanopb/encode (= 2.30910.0)
+  - nanopb/decode (2.30910.0)
+  - nanopb/encode (2.30910.0)
+  - OMSDK_Appodeal (1.4.2.0)
+  - PromisesObjC (2.4.1)
+  - share_plus (0.0.1):
+    - Flutter
+  - shared_preferences_foundation (0.0.1):
+    - Flutter
+    - FlutterMacOS
+  - StackIAB (2.2.3):
+    - StackIAB/StackIABAssets (= 2.2.3)
+    - StackIAB/StackMRAIDKit (= 2.2.3)
+    - StackIAB/StackNASTKit (= 2.2.3)
+    - StackIAB/StackOpenMeasure (= 2.2.3)
+    - StackIAB/StackRichMedia (= 2.2.3)
+    - StackIAB/StackVASTAssets (= 2.2.3)
+    - StackIAB/StackVASTKit (= 2.2.3)
+    - StackIAB/StackVideoPlayer (= 2.2.3)
+    - StackIAB/StackXML (= 2.2.3)
+    - StackModules (~> 1.5.0)
+  - StackIAB/StackIABAssets (2.2.3):
+    - StackModules (~> 1.5.0)
+  - StackIAB/StackMRAIDKit (2.2.3):
+    - StackIAB/StackIABAssets
+    - StackIAB/StackOpenMeasure
+    - StackModules (~> 1.5.0)
+  - StackIAB/StackNASTKit (2.2.3):
+    - StackIAB/StackVASTKit
+    - StackModules (~> 1.5.0)
+  - StackIAB/StackOpenMeasure (2.2.3):
+    - OMSDK_Appodeal (~> 1.4.2.0)
+    - StackModules (~> 1.5.0)
+  - StackIAB/StackRichMedia (2.2.3):
+    - StackIAB/StackIABAssets
+    - StackIAB/StackVASTAssets
+    - StackIAB/StackVideoPlayer
+    - StackModules (~> 1.5.0)
+  - StackIAB/StackVASTAssets (2.2.3):
+    - StackIAB/StackIABAssets
+    - StackIAB/StackXML
+    - StackModules (~> 1.5.0)
+  - StackIAB/StackVASTKit (2.2.3):
+    - StackIAB/StackMRAIDKit
+    - StackIAB/StackVASTAssets
+    - StackIAB/StackVideoPlayer
+    - StackModules (~> 1.5.0)
+  - StackIAB/StackVideoPlayer (2.2.3):
+    - StackModules (~> 1.5.0)
+  - StackIAB/StackXML (2.2.3):
+    - StackModules (~> 1.5.0)
+  - StackModules (1.5.6):
+    - StackModules/StackProductPresentation (= 1.5.6)
+  - StackModules/StackFoundation (1.5.6)
+  - StackModules/StackProductPresentation (1.5.6):
+    - StackModules/StackUIKit
+  - StackModules/StackUIKit (1.5.6):
+    - StackModules/StackFoundation
+  - UnityAds (4.8.0)
+  - url_launcher_ios (0.0.1):
+    - Flutter
+  - VungleSDK-iOS (6.12.3)
+  - YandexMobileAds (5.9.0):
+    - DivKit (~> 24.2)
+    - YandexMobileAds/Static (= 5.9.0)
+  - YandexMobileAds/Static (5.9.0):
+    - DivKit (~> 24.2)
+    - YandexMobileMetrica (< 5.0.0, >= 4.0.0)
+  - YandexMobileMetrica (4.5.2):
+    - YandexMobileMetrica/Static (= 4.5.2)
+  - YandexMobileMetrica/Static (4.5.2):
+    - YandexMobileMetrica/Static/Core (= 4.5.2)
+    - YandexMobileMetrica/Static/Crashes (= 4.5.2)
+  - YandexMobileMetrica/Static/Core (4.5.2)
+  - YandexMobileMetrica/Static/Crashes (4.5.2):
+    - YandexMobileMetrica/Static/Core
+  - yodo1mas (0.0.2):
+    - Flutter
+    - Yodo1MasFull (= 4.10.0)
+  - Yodo1MasCore (4.10.0):
+    - AFNetworking
+    - GoogleUserMessagingPlatform
+    - YYModel
+  - Yodo1MasFull (4.10.0):
+    - Yodo1MasCore (= 4.10.0)
+    - Yodo1MasMediationAdMob (= 4.10.0)
+    - Yodo1MasMediationApplovin (= 4.10.0)
+    - Yodo1MasMediationBidMachine (= 4.10.0)
+    - Yodo1MasMediationCSJ (= 4.10.0)
+    - Yodo1MasMediationFacebook (= 4.10.0)
+    - Yodo1MasMediationFyber (= 4.10.0)
+    - Yodo1MasMediationInMobi (= 4.10.0)
+    - Yodo1MasMediationIronSource (= 4.10.0)
+    - Yodo1MasMediationKidoz (= 4.10.0)
+    - Yodo1MasMediationMintegral (= 4.10.0)
+    - Yodo1MasMediationMyTarget (= 4.10.0)
+    - Yodo1MasMediationPangle (= 4.10.0)
+    - Yodo1MasMediationTencent (= 4.10.0)
+    - Yodo1MasMediationUnityAds (= 4.10.0)
+    - Yodo1MasMediationVungle (= 4.10.0)
+    - Yodo1MasMediationYandex (= 4.10.0)
+    - Yodo1MasMediationYodo1 (= 4.10.0)
+  - Yodo1MasMediationAdMob (4.10.0):
+    - Yodo1MasMediationAdMob/AppLovin (= 4.10.0)
+    - Yodo1MasMediationAdMob/Core (= 4.10.0)
+  - Yodo1MasMediationAdMob/AppLovin (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasMediationAdMob/Core (= 4.10.0)
+  - Yodo1MasMediationAdMob/Core (4.10.0):
+    - Google-Mobile-Ads-SDK (= 10.8.0)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationApplovin (4.10.0):
+    - Yodo1MasMediationApplovin/Core (= 4.10.0)
+  - Yodo1MasMediationApplovin/Core (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationBidMachine (4.10.0):
+    - Yodo1MasMediationBidMachine/AppLovin (= 4.10.0)
+    - Yodo1MasMediationBidMachine/Core (= 4.10.0)
+  - Yodo1MasMediationBidMachine/AppLovin (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasMediationBidMachine/Core (= 4.10.0)
+  - Yodo1MasMediationBidMachine/Core (4.10.0):
+    - BidMachine (= 2.3.0.2)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationCSJ (4.10.0):
+    - Yodo1MasMediationCSJ/AppLovin (= 4.10.0)
+    - Yodo1MasMediationCSJ/Core (= 4.10.0)
+  - Yodo1MasMediationCSJ/AppLovin (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasMediationCSJ/Core (= 4.10.0)
+  - Yodo1MasMediationCSJ/Core (4.10.0):
+    - Ads-CN/BUAdSDK_Compatible (= 4.9.0.7)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationFacebook (4.10.0):
+    - Yodo1MasMediationFacebook/AppLovin (= 4.10.0)
+    - Yodo1MasMediationFacebook/Core (= 4.10.0)
+  - Yodo1MasMediationFacebook/AppLovin (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasMediationFacebook/Core (= 4.10.0)
+  - Yodo1MasMediationFacebook/Core (4.10.0):
+    - FBAudienceNetwork (= 6.12.0)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationFyber (4.10.0):
+    - Yodo1MasMediationFyber/AppLovin (= 4.10.0)
+    - Yodo1MasMediationFyber/Core (= 4.10.0)
+  - Yodo1MasMediationFyber/AppLovin (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasMediationFyber/Core (= 4.10.0)
+  - Yodo1MasMediationFyber/Core (4.10.0):
+    - Fyber_Marketplace_SDK (= 8.1.9)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationInMobi (4.10.0):
+    - Yodo1MasMediationInMobi/AppLovin (= 4.10.0)
+    - Yodo1MasMediationInMobi/Core (= 4.10.0)
+  - Yodo1MasMediationInMobi/AppLovin (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasMediationInMobi/Core (= 4.10.0)
+  - Yodo1MasMediationInMobi/Core (4.10.0):
+    - InMobiSDK/Core (= 10.1.4)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationIronSource (4.10.0):
+    - Yodo1MasMediationIronSource/AppLovin (= 4.10.0)
+    - Yodo1MasMediationIronSource/Core (= 4.10.0)
+  - Yodo1MasMediationIronSource/AppLovin (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasMediationIronSource/Core (= 4.10.0)
+  - Yodo1MasMediationIronSource/Core (4.10.0):
+    - IronSourceSDK (= 7.3.1.0)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationKidoz (4.10.0):
+    - Yodo1MasMediationKidoz/Core (= 4.10.0)
+  - Yodo1MasMediationKidoz/Core (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - IronSourceSDK (= 7.3.1.0)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationMintegral (4.10.0):
+    - Yodo1MasMediationMintegral/AppLovin (= 4.10.0)
+    - Yodo1MasMediationMintegral/Core (= 4.10.0)
+  - Yodo1MasMediationMintegral/AppLovin (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasMediationMintegral/Core (= 4.10.0)
+  - Yodo1MasMediationMintegral/Core (4.10.0):
+    - MintegralAdSDK (= 7.4.1)
+    - MintegralAdSDK/BidSplashAd (= 7.4.1)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationMyTarget (4.10.0):
+    - Yodo1MasMediationMyTarget/AppLovin (= 4.10.0)
+    - Yodo1MasMediationMyTarget/Core (= 4.10.0)
+  - Yodo1MasMediationMyTarget/AppLovin (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasMediationMyTarget/Core (= 4.10.0)
+  - Yodo1MasMediationMyTarget/Core (4.10.0):
+    - myTargetSDK (= 5.18.0)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationPangle (4.10.0):
+    - Yodo1MasMediationPangle/AppLovin (= 4.10.0)
+    - Yodo1MasMediationPangle/Core (= 4.10.0)
+  - Yodo1MasMediationPangle/AppLovin (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasMediationPangle/Core (= 4.10.0)
+  - Yodo1MasMediationPangle/Core (4.10.0):
+    - Ads-Global/BUAdSDK_Compatible (= 5.3.1.1)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationTencent (4.10.0):
+    - Yodo1MasMediationTencent/AppLovin (= 4.10.0)
+    - Yodo1MasMediationTencent/Core (= 4.10.0)
+  - Yodo1MasMediationTencent/AppLovin (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasMediationTencent/Core (= 4.10.0)
+  - Yodo1MasMediationTencent/Core (4.10.0):
+    - GDTMobSDK (= 4.14.45)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationUnityAds (4.10.0):
+    - Yodo1MasMediationUnityAds/AppLovin (= 4.10.0)
+    - Yodo1MasMediationUnityAds/Core (= 4.10.0)
+  - Yodo1MasMediationUnityAds/AppLovin (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasMediationUnityAds/Core (= 4.10.0)
+  - Yodo1MasMediationUnityAds/Core (4.10.0):
+    - UnityAds (= 4.8.0)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationVungle (4.10.0):
+    - Yodo1MasMediationVungle/AppLovin (= 4.10.0)
+    - Yodo1MasMediationVungle/Core (= 4.10.0)
+  - Yodo1MasMediationVungle/AppLovin (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasMediationVungle/Core (= 4.10.0)
+  - Yodo1MasMediationVungle/Core (4.10.0):
+    - VungleSDK-iOS (= 6.12.3)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationYandex (4.10.0):
+    - Yodo1MasMediationYandex/AppLovin (= 4.10.0)
+    - Yodo1MasMediationYandex/Core (= 4.10.0)
+  - Yodo1MasMediationYandex/AppLovin (4.10.0):
+    - AppLovinSDK (= 11.10.1)
+    - Yodo1MasMediationYandex/Core (= 4.10.0)
+  - Yodo1MasMediationYandex/Core (4.10.0):
+    - YandexMobileAds (= 5.9.0)
+    - Yodo1MasCore (= 4.10.0)
+  - Yodo1MasMediationYodo1 (4.10.0):
+    - Yodo1MasCore (= 4.10.0)
+  - YYModel (1.0.4)
+
+DEPENDENCIES:
+  - audioplayers_darwin (from `.symlinks/plugins/audioplayers_darwin/darwin`)
+  - Flutter (from `Flutter`)
+  - in_app_purchase_storekit (from `.symlinks/plugins/in_app_purchase_storekit/darwin`)
+  - in_app_review (from `.symlinks/plugins/in_app_review/ios`)
+  - share_plus (from `.symlinks/plugins/share_plus/ios`)
+  - shared_preferences_foundation (from `.symlinks/plugins/shared_preferences_foundation/darwin`)
+  - url_launcher_ios (from `.symlinks/plugins/url_launcher_ios/ios`)
+  - yodo1mas (from `.symlinks/plugins/yodo1mas/ios`)
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs:
+    - Ads-CN
+    - Ads-Global
+    - AFNetworking
+    - AppLovinSDK
+    - BidMachine
+    - BUAdSDK
+    - BURelyFoundation
+    - BURelyFoundation_Global
+    - DivKit
+    - DivKit_Base
+    - DivKit_BaseTiny
+    - DivKit_BaseUI
+    - DivKit_CommonCore
+    - DivKit_LayoutKit
+    - DivKit_LayoutKitInterface
+    - DivKit_Networking
+    - DivKit_Serialization
+    - FBAudienceNetwork
+    - Fyber_Marketplace_SDK
+    - GDTMobSDK
+    - Google-Mobile-Ads-SDK
+    - GoogleAppMeasurement
+    - GoogleUserMessagingPlatform
+    - GoogleUtilities
+    - InMobiSDK
+    - IronSourceSDK
+    - MintegralAdSDK
+    - myTargetSDK
+    - myTrackerSDK
+    - nanopb
+    - OMSDK_Appodeal
+    - PromisesObjC
+    - StackIAB
+    - StackModules
+    - UnityAds
+    - VungleSDK-iOS
+    - YandexMobileAds
+    - YandexMobileMetrica
+    - YYModel
+  https://github.com/Yodo1Games/MAS-Spec.git:
+    - Yodo1MasCore
+    - Yodo1MasFull
+    - Yodo1MasMediationAdMob
+    - Yodo1MasMediationApplovin
+    - Yodo1MasMediationBidMachine
+    - Yodo1MasMediationCSJ
+    - Yodo1MasMediationFacebook
+    - Yodo1MasMediationFyber
+    - Yodo1MasMediationInMobi
+    - Yodo1MasMediationIronSource
+    - Yodo1MasMediationKidoz
+    - Yodo1MasMediationMintegral
+    - Yodo1MasMediationMyTarget
+    - Yodo1MasMediationPangle
+    - Yodo1MasMediationTencent
+    - Yodo1MasMediationUnityAds
+    - Yodo1MasMediationVungle
+    - Yodo1MasMediationYandex
+    - Yodo1MasMediationYodo1
+
+EXTERNAL SOURCES:
+  audioplayers_darwin:
+    :path: ".symlinks/plugins/audioplayers_darwin/darwin"
+  Flutter:
+    :path: Flutter
+  in_app_purchase_storekit:
+    :path: ".symlinks/plugins/in_app_purchase_storekit/darwin"
+  in_app_review:
+    :path: ".symlinks/plugins/in_app_review/ios"
+  share_plus:
+    :path: ".symlinks/plugins/share_plus/ios"
+  shared_preferences_foundation:
+    :path: ".symlinks/plugins/shared_preferences_foundation/darwin"
+  url_launcher_ios:
+    :path: ".symlinks/plugins/url_launcher_ios/ios"
+  yodo1mas:
+    :path: ".symlinks/plugins/yodo1mas/ios"
+
+SPEC CHECKSUMS:
+  Ads-CN: d77f39f7fd2d1b0c45fdba79a517cb7fa6af665d
+  Ads-Global: 37bd513d66565efa349ae5090edcb1cc342d43bf
+  AFNetworking: 3bd23d814e976cd148d7d44c3ab78017b744cd58
+  AppLovinSDK: a76e8ec3d34fb172c7a32c15efe6805e070c918a
+  audioplayers_darwin: 835ced6edd4c9fc8ebb0a7cc9e294a91d99917d5
+  BidMachine: cfb3e056683e0dea0bf597dbca9865f420b00c99
+  BUAdSDK: 6ca2a94b083208150cda71b4a637aaadca6d1d45
+  BURelyFoundation: a8626e5ace16231f070854832f39aab2bdafaeeb
+  BURelyFoundation_Global: 1d1813784aecc249311d4df1b7e80e1dbd559dc3
+  DivKit: f2151bd0bfc67e0b4ad949e8cd1caa7379253bef
+  DivKit_Base: 263499ebc77c217314d4bee1b374781c3643c8a9
+  DivKit_BaseTiny: 42535fa725058957129f231b4b52d394ed4d7ea9
+  DivKit_BaseUI: cb86da6096de4a3bb670b4196ddeed0334acd671
+  DivKit_CommonCore: dd26a3f7dcc9010ec3a4ed3c5c3718e7a882536a
+  DivKit_LayoutKit: cdcfa56dd6a88495703350bb63f410dde426435c
+  DivKit_LayoutKitInterface: f0dae7b2e7a024d0340914490b1c06c0e6a926ae
+  DivKit_Networking: cd028559a160baa76c43fda52174f2f83c87b747
+  DivKit_Serialization: b4d8a4672de9134889c5f92f5f7e04e04112e660
+  FBAudienceNetwork: e0fcc9091fced34910ed0b6da06f129db46ac9e6
+  Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
+  Fyber_Marketplace_SDK: 8004b76b5515dafbd0e185d01c4644d522869725
+  GDTMobSDK: 149d13de51d63a8ac0368836fd06fd7db52de816
+  Google-Mobile-Ads-SDK: 69daa7fb42061b425340706e382e87fab3e666a3
+  GoogleAppMeasurement: f9de05ee17401e3355f68e8fc8b5064d429f5918
+  GoogleUserMessagingPlatform: befe603da6501006420c206222acd449bba45a9c
+  GoogleUtilities: ea963c370a38a8069cc5f7ba4ca849a60b6d7d15
+  in_app_purchase_storekit: d1a48cb0f8b29dbf5f85f782f5dd79b21b90a5e6
+  in_app_review: 7dd1ea365263f834b8464673f9df72c80c17c937
+  InMobiSDK: 285be689e0e92f68d436f0486ddc476f086d60c8
+  IronSourceSDK: eb6d95e3528d2163343d79ec70ec7d065e808864
+  MintegralAdSDK: 55840e78c0accaf32e294bc39b912cce9065cca6
+  myTargetSDK: 9750993948a04c3793836dbfb4c690aafe624f00
+  myTrackerSDK: df675bf18db63d9a426bd00d6c3dec4ba4bea57e
+  nanopb: 438bc412db1928dac798aa6fd75726007be04262
+  OMSDK_Appodeal: c3e648a353665dc4c0a8235d6e7efa66b8277ab5
+  PromisesObjC: 752c3227f599e3467650e47ea36f433eeb10c273
+  share_plus: eccd7beb7cea61271aeed1800e8ccb2b952c0c7f
+  shared_preferences_foundation: 7036424c3d8ec98dfe75ff1667cb0cd531ec82bb
+  StackIAB: 1bb11e7657fbae0146bd6a4be4bfe72c032a7a52
+  StackModules: cd6a5b810418cc8eb9c0c426f0cf564b3b83aeec
+  UnityAds: 390144b2029ac9ce2ec81c3cfd0007686b59236a
+  url_launcher_ios: 7a95fa5b60cc718a708b8f2966718e93db0cef1b
+  VungleSDK-iOS: 27725029a42dfb9e39c67956637233fde1ee1797
+  YandexMobileAds: 27cf82a14bc2f689af2691b684892f881c45ef3e
+  YandexMobileMetrica: f5368ee93f286c793d73b58da00929babfc897c1
+  yodo1mas: fd0c93d213b86169b1a63cf78a485a5e88a2c28c
+  Yodo1MasCore: f7a5aaa8858c832a489538d1774e78e5798d4b2b
+  Yodo1MasFull: c11715f253fded990e68fad424477436753068f5
+  Yodo1MasMediationAdMob: 48214020b27a2ff7b35371142c354f144b7522ea
+  Yodo1MasMediationApplovin: 51274f7b85c1102093d7f5ebb2bbb7c6c2b91446
+  Yodo1MasMediationBidMachine: 5ca7096f64b3f6ed17f2de7ae7f74ee5f49b875d
+  Yodo1MasMediationCSJ: 7ae6629f0ce533c6d8c771bb14e7c9cf2a4fcb23
+  Yodo1MasMediationFacebook: d093ffd17e5f2b0efe0e83aecc82920ef2a3d4d3
+  Yodo1MasMediationFyber: fd664e5514c998f243ef00d4c2299ecac42e6184
+  Yodo1MasMediationInMobi: a4f0a9af07fa68a9cde9c7e5436d4aa615abd868
+  Yodo1MasMediationIronSource: 3729e0c3d87c96576cea6f769e45a496d4ce17a4
+  Yodo1MasMediationKidoz: 1a9e1b389e059e3f5484e7fadbd46f5f20e22b64
+  Yodo1MasMediationMintegral: 493629b02770309cf8aa7bfc2ab2bfc084075704
+  Yodo1MasMediationMyTarget: d42dacfa6e84594c9cd13fe2217a04996e2f3de9
+  Yodo1MasMediationPangle: 20e8d8a6feb1e96531da761cbd138d280a484906
+  Yodo1MasMediationTencent: c082576b742486288c29b02600ca6609ded0231c
+  Yodo1MasMediationUnityAds: c9f6f8dab711cb97b7e17256c59d5658b177178a
+  Yodo1MasMediationVungle: 83d700a06e0cab343d79bee2f40253e2a50f9184
+  Yodo1MasMediationYandex: 2dac78113b47117ed4f5c5e55cb7be6f0b218101
+  Yodo1MasMediationYodo1: 07c0edbbfee045a6df1d421424aa733945b8e599
+  YYModel: 2a7fdd96aaa4b86a824e26d0c517de8928c04b30
+
+PODFILE CHECKSUM: d96f90ff816aff7af0e3bc390bb5a793aaf90200
+
+COCOAPODS: 1.17.0
