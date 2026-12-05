@@ -14,3 +14,14 @@ import UIKit
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
   }
 }
+
+/// Compatibility shim for third-party ad SDKs referencing Apple's removed iAd.framework `ADClient`.
+@objc(ADClient)
+final class ADClient: NSObject {
+  @objc static func sharedClient() -> ADClient? { nil }
+  @objc func requestAttributionDetailsWithBlock(
+    _ completionHandler: (([AnyHashable: Any]?, Error?) -> Void)?
+  ) {
+    completionHandler?(nil, nil)
+  }
+}
