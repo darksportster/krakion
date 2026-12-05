@@ -29,11 +29,41 @@ require File.expand_path(File.join('packages', 'flutter_tools', 'bin', 'podhelpe
 
 flutter_ios_podfile_setup
 
+# Replace Yodo1MasFull with Yodo1MasCore in yodo1mas.podspec to avoid China-only
+# Yodo1MasMediationCSJ / BUAdSDK (pglstatp-toutiao.com CDN frequently resets connections).
+yodo1_podspec = File.join(__dir__, '.symlinks', 'plugins', 'yodo1mas', 'ios', 'yodo1mas.podspec')
+if File.exist?(yodo1_podspec)
+  real_podspec = File.realpath(yodo1_podspec)
+  spec_content = File.read(real_podspec)
+  if spec_content.include?("s.dependency 'Yodo1MasFull', '4.10.0'")
+    File.chmod(0644, real_podspec)
+    File.write(real_podspec, spec_content.gsub("s.dependency 'Yodo1MasFull', '4.10.0'", "s.dependency 'Yodo1MasCore', '4.10.0'"))
+  end
+end
+
 target 'Runner' do
   use_frameworks! :linkage => :static
   use_modular_headers!
 
   flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
+
+  # All international Yodo1 MAS 4.10.0 mediation adapters (excluding CSJ/Tencent China SDKs)
+  pod 'Yodo1MasMediationAdMob', '4.10.0'
+  pod 'Yodo1MasMediationApplovin', '4.10.0'
+  pod 'Yodo1MasMediationBidMachine', '4.10.0'
+  pod 'Yodo1MasMediationFacebook', '4.10.0'
+  pod 'Yodo1MasMediationFyber', '4.10.0'
+  pod 'Yodo1MasMediationInMobi', '4.10.0'
+  pod 'Yodo1MasMediationIronSource', '4.10.0'
+  pod 'Yodo1MasMediationKidoz', '4.10.0'
+  pod 'Yodo1MasMediationMintegral', '4.10.0'
+  pod 'Yodo1MasMediationMyTarget', '4.10.0'
+  pod 'Yodo1MasMediationPangle', '4.10.0'
+  pod 'Yodo1MasMediationUnityAds', '4.10.0'
+  pod 'Yodo1MasMediationVungle', '4.10.0'
+  pod 'Yodo1MasMediationYandex', '4.10.0'
+  pod 'Yodo1MasMediationYodo1', '4.10.0'
+
   target 'RunnerTests' do
     inherit! :search_paths
   end
