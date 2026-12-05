@@ -48,7 +48,7 @@ target 'Runner' do
   flutter_install_all_ios_pods File.dirname(File.realpath(__FILE__))
 
   # International Yodo1 MAS 4.10.0 mediation adapters
-  # Excludes China SDKs (CSJ/Tencent) and Russia SDKs (MyTarget/Yandex, which link removed iAd ADClient on Xcode 16.3+)
+  # Excludes China/Bytedance SDKs (CSJ/Tencent/Pangle) and Russia SDKs (MyTarget/Yandex, which link removed iAd ADClient)
   pod 'Yodo1MasMediationAdMob', '4.10.0'
   pod 'Yodo1MasMediationApplovin', '4.10.0'
   pod 'Yodo1MasMediationBidMachine', '4.10.0'
@@ -58,7 +58,6 @@ target 'Runner' do
   pod 'Yodo1MasMediationIronSource', '4.10.0'
   pod 'Yodo1MasMediationKidoz', '4.10.0'
   pod 'Yodo1MasMediationMintegral', '4.10.0'
-  pod 'Yodo1MasMediationPangle', '4.10.0'
   pod 'Yodo1MasMediationUnityAds', '4.10.0'
   pod 'Yodo1MasMediationVungle', '4.10.0'
   pod 'Yodo1MasMediationYodo1', '4.10.0'
