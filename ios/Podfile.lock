@@ -63,37 +63,6 @@ PODS:
     - BURelyFoundation_Global/Zip
   - BURelyFoundation_Global/Zip (0.1.1.3):
     - BURelyFoundation_Global/Foundation
-  - DivKit (24.2.0):
-    - DivKit_Base (= 24.2.0)
-    - DivKit_BaseTiny (= 24.2.0)
-    - DivKit_BaseUI (= 24.2.0)
-    - DivKit_CommonCore (= 24.2.0)
-    - DivKit_LayoutKit (= 24.2.0)
-    - DivKit_LayoutKitInterface (= 24.2.0)
-    - DivKit_Networking (= 24.2.0)
-    - DivKit_Serialization (= 24.2.0)
-  - DivKit_Base (24.2.0):
-    - DivKit_BaseTiny (= 24.2.0)
-    - DivKit_BaseUI (= 24.2.0)
-  - DivKit_BaseTiny (24.2.0)
-  - DivKit_BaseUI (24.2.0):
-    - DivKit_BaseTiny (= 24.2.0)
-  - DivKit_CommonCore (24.2.0):
-    - DivKit_Base (= 24.2.0)
-    - DivKit_BaseTiny (= 24.2.0)
-  - DivKit_LayoutKit (24.2.0):
-    - DivKit_BaseTiny (= 24.2.0)
-    - DivKit_BaseUI (= 24.2.0)
-    - DivKit_CommonCore (= 24.2.0)
-    - DivKit_LayoutKitInterface (= 24.2.0)
-  - DivKit_LayoutKitInterface (24.2.0):
-    - DivKit_Base (= 24.2.0)
-    - DivKit_BaseTiny (= 24.2.0)
-    - DivKit_BaseUI (= 24.2.0)
-  - DivKit_Networking (24.2.0):
-    - DivKit_Base (= 24.2.0)
-  - DivKit_Serialization (24.2.0):
-    - DivKit_CommonCore (= 24.2.0)
   - FBAudienceNetwork (6.12.0)
   - Flutter (1.0.0)
   - Fyber_Marketplace_SDK (8.1.9):
@@ -195,9 +164,6 @@ PODS:
     - MintegralAdSDK/NativeAd
   - MintegralAdSDK/SplashAd (7.4.1):
     - MintegralAdSDK/NativeAd
-  - myTargetSDK (5.18.0):
-    - myTrackerSDK (~> 3.0.3)
-  - myTrackerSDK (3.0.8)
   - nanopb (2.30910.0):
     - nanopb/decode (= 2.30910.0)
     - nanopb/encode (= 2.30910.0)
@@ -262,20 +228,6 @@ PODS:
   - url_launcher_ios (0.0.1):
     - Flutter
   - VungleSDK-iOS (6.12.3)
-  - YandexMobileAds (5.9.0):
-    - DivKit (~> 24.2)
-    - YandexMobileAds/Static (= 5.9.0)
-  - YandexMobileAds/Static (5.9.0):
-    - DivKit (~> 24.2)
-    - YandexMobileMetrica (< 5.0.0, >= 4.0.0)
-  - YandexMobileMetrica (4.5.2):
-    - YandexMobileMetrica/Static (= 4.5.2)
-  - YandexMobileMetrica/Static (4.5.2):
-    - YandexMobileMetrica/Static/Core (= 4.5.2)
-    - YandexMobileMetrica/Static/Crashes (= 4.5.2)
-  - YandexMobileMetrica/Static/Core (4.5.2)
-  - YandexMobileMetrica/Static/Crashes (4.5.2):
-    - YandexMobileMetrica/Static/Core
   - yodo1mas (0.0.2):
     - Flutter
     - Yodo1MasCore (= 4.10.0)
@@ -358,15 +310,6 @@ PODS:
     - MintegralAdSDK (= 7.4.1)
     - MintegralAdSDK/BidSplashAd (= 7.4.1)
     - Yodo1MasCore (= 4.10.0)
-  - Yodo1MasMediationMyTarget (4.10.0):
-    - Yodo1MasMediationMyTarget/AppLovin (= 4.10.0)
-    - Yodo1MasMediationMyTarget/Core (= 4.10.0)
-  - Yodo1MasMediationMyTarget/AppLovin (4.10.0):
-    - AppLovinSDK (= 11.10.1)
-    - Yodo1MasMediationMyTarget/Core (= 4.10.0)
-  - Yodo1MasMediationMyTarget/Core (4.10.0):
-    - myTargetSDK (= 5.18.0)
-    - Yodo1MasCore (= 4.10.0)
   - Yodo1MasMediationPangle (4.10.0):
     - Yodo1MasMediationPangle/AppLovin (= 4.10.0)
     - Yodo1MasMediationPangle/Core (= 4.10.0)
@@ -394,15 +337,6 @@ PODS:
   - Yodo1MasMediationVungle/Core (4.10.0):
     - VungleSDK-iOS (= 6.12.3)
     - Yodo1MasCore (= 4.10.0)
-  - Yodo1MasMediationYandex (4.10.0):
-    - Yodo1MasMediationYandex/AppLovin (= 4.10.0)
-    - Yodo1MasMediationYandex/Core (= 4.10.0)
-  - Yodo1MasMediationYandex/AppLovin (4.10.0):
-    - AppLovinSDK (= 11.10.1)
-    - Yodo1MasMediationYandex/Core (= 4.10.0)
-  - Yodo1MasMediationYandex/Core (4.10.0):
-    - YandexMobileAds (= 5.9.0)
-    - Yodo1MasCore (= 4.10.0)
   - Yodo1MasMediationYodo1 (4.10.0):
     - Yodo1MasCore (= 4.10.0)
   - YYModel (1.0.4)
@@ -425,11 +359,9 @@ DEPENDENCIES:
   - Yodo1MasMediationIronSource (= 4.10.0)
   - Yodo1MasMediationKidoz (= 4.10.0)
   - Yodo1MasMediationMintegral (= 4.10.0)
-  - Yodo1MasMediationMyTarget (= 4.10.0)
   - Yodo1MasMediationPangle (= 4.10.0)
   - Yodo1MasMediationUnityAds (= 4.10.0)
   - Yodo1MasMediationVungle (= 4.10.0)
-  - Yodo1MasMediationYandex (= 4.10.0)
   - Yodo1MasMediationYodo1 (= 4.10.0)
 
 SPEC REPOS:
@@ -439,15 +371,6 @@ SPEC REPOS:
     - AppLovinSDK
     - BidMachine
     - BURelyFoundation_Global
-    - DivKit
-    - DivKit_Base
-    - DivKit_BaseTiny
-    - DivKit_BaseUI
-    - DivKit_CommonCore
-    - DivKit_LayoutKit
-    - DivKit_LayoutKitInterface
-    - DivKit_Networking
-    - DivKit_Serialization
     - FBAudienceNetwork
     - Fyber_Marketplace_SDK
     - Google-Mobile-Ads-SDK
@@ -457,8 +380,6 @@ SPEC REPOS:
     - InMobiSDK
     - IronSourceSDK
     - MintegralAdSDK
-    - myTargetSDK
-    - myTrackerSDK
     - nanopb
     - OMSDK_Appodeal
     - PromisesObjC
@@ -466,8 +387,6 @@ SPEC REPOS:
     - StackModules
     - UnityAds
     - VungleSDK-iOS
-    - YandexMobileAds
-    - YandexMobileMetrica
     - YYModel
   https://github.com/Yodo1Games/MAS-Spec.git:
     - Yodo1MasCore
@@ -480,11 +399,9 @@ SPEC REPOS:
     - Yodo1MasMediationIronSource
     - Yodo1MasMediationKidoz
     - Yodo1MasMediationMintegral
-    - Yodo1MasMediationMyTarget
     - Yodo1MasMediationPangle
     - Yodo1MasMediationUnityAds
     - Yodo1MasMediationVungle
-    - Yodo1MasMediationYandex
     - Yodo1MasMediationYodo1
 
 EXTERNAL SOURCES:
@@ -512,15 +429,6 @@ SPEC CHECKSUMS:
   audioplayers_darwin: 835ced6edd4c9fc8ebb0a7cc9e294a91d99917d5
   BidMachine: cfb3e056683e0dea0bf597dbca9865f420b00c99
   BURelyFoundation_Global: 1d1813784aecc249311d4df1b7e80e1dbd559dc3
-  DivKit: f2151bd0bfc67e0b4ad949e8cd1caa7379253bef
-  DivKit_Base: 263499ebc77c217314d4bee1b374781c3643c8a9
-  DivKit_BaseTiny: 42535fa725058957129f231b4b52d394ed4d7ea9
-  DivKit_BaseUI: cb86da6096de4a3bb670b4196ddeed0334acd671
-  DivKit_CommonCore: dd26a3f7dcc9010ec3a4ed3c5c3718e7a882536a
-  DivKit_LayoutKit: cdcfa56dd6a88495703350bb63f410dde426435c
-  DivKit_LayoutKitInterface: f0dae7b2e7a024d0340914490b1c06c0e6a926ae
-  DivKit_Networking: cd028559a160baa76c43fda52174f2f83c87b747
-  DivKit_Serialization: b4d8a4672de9134889c5f92f5f7e04e04112e660
   FBAudienceNetwork: e0fcc9091fced34910ed0b6da06f129db46ac9e6
   Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
   Fyber_Marketplace_SDK: 8004b76b5515dafbd0e185d01c4644d522869725
@@ -533,8 +441,6 @@ SPEC CHECKSUMS:
   InMobiSDK: 285be689e0e92f68d436f0486ddc476f086d60c8
   IronSourceSDK: eb6d95e3528d2163343d79ec70ec7d065e808864
   MintegralAdSDK: 55840e78c0accaf32e294bc39b912cce9065cca6
-  myTargetSDK: 9750993948a04c3793836dbfb4c690aafe624f00
-  myTrackerSDK: df675bf18db63d9a426bd00d6c3dec4ba4bea57e
   nanopb: 438bc412db1928dac798aa6fd75726007be04262
   OMSDK_Appodeal: c3e648a353665dc4c0a8235d6e7efa66b8277ab5
   PromisesObjC: 752c3227f599e3467650e47ea36f433eeb10c273
@@ -545,8 +451,6 @@ SPEC CHECKSUMS:
   UnityAds: 390144b2029ac9ce2ec81c3cfd0007686b59236a
   url_launcher_ios: 7a95fa5b60cc718a708b8f2966718e93db0cef1b
   VungleSDK-iOS: 27725029a42dfb9e39c67956637233fde1ee1797
-  YandexMobileAds: 27cf82a14bc2f689af2691b684892f881c45ef3e
-  YandexMobileMetrica: f5368ee93f286c793d73b58da00929babfc897c1
   yodo1mas: e984ceff15117e4bc76c94b888362b7ce28d0a2d
   Yodo1MasCore: f7a5aaa8858c832a489538d1774e78e5798d4b2b
   Yodo1MasMediationAdMob: 48214020b27a2ff7b35371142c354f144b7522ea
@@ -558,14 +462,12 @@ SPEC CHECKSUMS:
   Yodo1MasMediationIronSource: 3729e0c3d87c96576cea6f769e45a496d4ce17a4
   Yodo1MasMediationKidoz: 1a9e1b389e059e3f5484e7fadbd46f5f20e22b64
   Yodo1MasMediationMintegral: 493629b02770309cf8aa7bfc2ab2bfc084075704
-  Yodo1MasMediationMyTarget: d42dacfa6e84594c9cd13fe2217a04996e2f3de9
   Yodo1MasMediationPangle: 20e8d8a6feb1e96531da761cbd138d280a484906
   Yodo1MasMediationUnityAds: c9f6f8dab711cb97b7e17256c59d5658b177178a
   Yodo1MasMediationVungle: 83d700a06e0cab343d79bee2f40253e2a50f9184
-  Yodo1MasMediationYandex: 2dac78113b47117ed4f5c5e55cb7be6f0b218101
   Yodo1MasMediationYodo1: 07c0edbbfee045a6df1d421424aa733945b8e599
   YYModel: 2a7fdd96aaa4b86a824e26d0c517de8928c04b30
 
-PODFILE CHECKSUM: ed4bd395a02ed673b9dbf803fecb03c8312caac5
+PODFILE CHECKSUM: 4ae5edd7fcedee3d3a048b8066e4acc2f4203942
 
 COCOAPODS: 1.17.0
